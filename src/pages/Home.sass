@@ -1,11 +1,11 @@
-@import '../../assets/variables.sass'
+@import '../assets/variables.sass'
 
 main#home
     @include verticalCenter
     width: 100vw
     height: 100vh
     overflow: hidden
-    background: $color-background
+    background: $color-linear-background
 
     div.links
         @include horizontalSpaced
@@ -16,5 +16,5 @@ main#home
     h1
         @include verticalCenter
         box-shadow: none
-        font-size: clamp(2rem, 5vw, 4rem)
+        font-size: clamp(2rem, 5vh, 3rem)
         flex-grow: 1
